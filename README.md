@@ -21,11 +21,6 @@ A real-time alert notification system that bridges TradingView alerts to a physi
 - ✅ Visual and audio differentiation for alert types
 - ✅ Make.com webhook integration
 
-## 📸 Demo
-
-![Device Photo](docs/images/device_photo.jpg)
-
-[View Demo Video](https://youtube.com/your-demo-video)
 
 ## 🛠️ Hardware Requirements
 
